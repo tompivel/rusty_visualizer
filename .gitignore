@@ -1,6 +1,7 @@
 # --- Rust / Cargo ---
 # Directorio de compilación (binarios y artefactos)
 /target/
+/frames_temp/
 
 # Bloqueo de dependencias:
 # Generalmente se DEBE subir el Cargo.lock para aplicaciones (binarios).
