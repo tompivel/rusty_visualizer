@@ -1,0 +1,56 @@
+# --- Rust / Cargo ---
+# Directorio de compilación (binarios y artefactos)
+/target/
+
+# Bloqueo de dependencias:
+# Generalmente se DEBE subir el Cargo.lock para aplicaciones (binarios).
+# Si estás haciendo una librería, a veces se ignora, pero se recomienda subirlo.
+# Cargo.lock
+
+# --- Archivos de Video y Media (Lo que pediste) ---
+# Ignorar videos para no inflar el tamaño del repositorio
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Audio (Opcional, útil si extraes audio)
+*.mp3
+*.wav
+*.aac
+*.flac
+
+# --- IDEs y Editores de Texto ---
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ / RustRover
+.idea/
+
+# Vim / Neovim (archivos swap)
+*.swp
+*.swo
+
+# --- Sistema Operativo ---
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Linux
+*~
+
+# --- Archivos temporales o de salida ---
+# Si tu programa genera logs o archivos de salida específicos
+*.log
+output/
+tmp/
